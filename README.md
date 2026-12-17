@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Agent World
+# 
 
 An isometric game where autonomous NPCs explore, make decisions, and hold conversations — all powered by an LLM. The player moves freely on a procedurally generated tile map while NPCs take turns reasoning about the world through Claude.
 
