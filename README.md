@@ -24,27 +24,6 @@ Built to explore emergent behaviour when LLM-driven agents share a persistent wo
 - **Vite** — bundler / dev server (with custom proxy plugins for the Anthropic API)
 - **Anthropic Claude** — NPC decision-making, conversations, memory summarization, goal extraction
 
-## Setup
-
-```bash
-npm install
-```
-
-Create a `.env` file in the project root:
-
-```
-ANTHROPIC_API_KEY=your-api-key-here
-```
-
-## Run
-
-```bash
-npm run dev      # http://localhost:8080
-npm run build    # production build → dist/
-npm test         # run focused Vitest coverage
-```
-
-The dev server must be restarted after changing `.env`.
 
 ## Controls
 
@@ -79,18 +58,6 @@ Subsystems can be toggled at runtime from the browser dev console: `FEATURES.goa
 
 The Code Forge is intentionally limited to pure synchronous JavaScript that runs inside the sandbox. It cannot send emails, access the network, call external APIs, read or write files, or access databases. Unsupported requests are rejected honestly so NPCs can remember the limitation and choose a different approach.
 
-## Documentation
-
-Detailed docs are in the [`doc/`](doc/) folder:
-
-| Doc | Contents |
-|-----|----------|
-| [Overview](doc/overview.md) | Project summary, setup, controls |
-| [Architecture](doc/architecture.md) | File structure, system design, data flow |
-| [Turn System](doc/turn-system.md) | NPC turn loop, commands, pause/resume |
-| [LLM Integration](doc/llm-integration.md) | Prompts, API proxy, memory, debugging |
-| [Conversations](doc/conversations.md) | NPC-NPC and Player-NPC conversation system |
-| [Evaluation](doc/evaluation.md) | Headless scenario runner, CLI usage, authoring guide |
 =======
 # NEXORA
 >>>>>>> f6fc05f61012b3ab724d8bd6516a545ebaeee416
