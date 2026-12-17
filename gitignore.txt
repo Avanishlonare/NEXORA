@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Server secrets
+.env
+server/.env
+server/data/
+
+# NPC log files (generated at runtime)
+data/logs/chronological-*.md
+data/logs/goals-*.md
+data/logs/reflection-*.md
+
+data/functions/*.json
+
+# Evaluation results
+data/test-results/
+
+.ai-policy/
+.claude/
+.githooks/
+CLAUDE.md
+ai-workflow.md
+project-spec.md
